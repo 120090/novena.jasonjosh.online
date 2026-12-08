@@ -1,0 +1,275 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mamá, Guarda Este Momento — Sal en la foto con tus hijos</title>
+<meta name="description" content="Sistema paso a paso para tomar fotos hermosas con tus hijos usando solo tu celular.">
+<meta property="og:title" content="Mamá, Guarda Este Momento">
+<meta property="og:description" content="Sal en la foto: cómo tomar fotos hermosas con tus hijos usando solo tu celular.">
+<meta property="og:image" content="https://mama-guarda-este-momento.pages.dev/img/hero.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,800;1,600&family=Nunito+Sans:wght@400;700;800&display=swap" rel="stylesheet">
+<!-- Meta Pixel -->
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
+document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init','5089865981288715');
+fbq('track','PageView');
+</script>
+<!-- End Meta Pixel -->
+<style>
+:root{--crema:#FBF6F0;--arena:#F1E6DA;--rosa:#C9877A;--rosa-osc:#A8665A;--cafe:#3E2F2A;--gris:#6D5F59;--verde:#7C8B6F}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Nunito Sans",system-ui,sans-serif;color:var(--cafe);background:var(--crema);line-height:1.65;font-size:18px}
+h1,h2,h3{font-family:"Playfair Display",Georgia,serif;line-height:1.2;margin:0 0 .6em}
+h1{font-size:clamp(2rem,5vw,3.2rem)}
+h2{font-size:clamp(1.6rem,4vw,2.4rem);text-align:center}
+h3{font-size:1.3rem}
+em{color:var(--rosa-osc);font-style:italic}
+img{max-width:100%;display:block}
+.wrap{max-width:1000px;margin:0 auto;padding:0 20px}
+section{padding:72px 0}
+.alt{background:var(--arena)}
+.oscuro{background:var(--cafe);color:var(--crema)}
+.oscuro h2{color:#fff}
+.center{text-align:center}
+.eyebrow{display:inline-block;letter-spacing:.14em;text-transform:uppercase;font-size:.78rem;font-weight:800;color:var(--rosa-osc);margin-bottom:14px}
+.lead{font-size:1.2rem;color:var(--gris);max-width:720px;margin:0 auto 28px}
+.oscuro .lead{color:#E9DCD2}
+.btn{display:inline-block;background:var(--rosa);color:#fff;text-decoration:none;font-weight:800;letter-spacing:.04em;text-transform:uppercase;padding:18px 34px;border-radius:999px;box-shadow:0 8px 20px rgba(169,102,90,.3);transition:.2s;text-align:center;font-size:.95rem}
+.btn:hover{background:var(--rosa-osc);transform:translateY(-2px)}
+.cta{margin-top:30px;text-align:center}
+.hero{padding:48px 0 64px}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
+.hero img{border-radius:22px;box-shadow:0 20px 40px rgba(62,47,42,.18)}
+.polas{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:40px}
+.pola{background:#fff;padding:10px 10px 14px;border-radius:6px;box-shadow:0 10px 24px rgba(62,47,42,.12);text-align:center;font-family:"Playfair Display",serif;font-style:italic;color:var(--gris)}
+.pola img{border-radius:3px;margin-bottom:8px;aspect-ratio:4/5;object-fit:cover;width:100%}
+.pola:nth-child(1){transform:rotate(-2deg)}.pola:nth-child(3){transform:rotate(2deg)}
+ul.check{list-style:none;padding:0;max-width:760px;margin:0 auto}
+ul.check li{padding:12px 0 12px 40px;position:relative;border-bottom:1px solid rgba(62,47,42,.08)}
+ul.check li:before{content:"✓";position:absolute;left:4px;top:12px;width:26px;height:26px;border-radius:50%;background:var(--verde);color:#fff;font-weight:800;font-size:.85rem;display:flex;align-items:center;justify-content:center}
+ul.miedo li:before{content:"✕";background:var(--rosa)}
+.tres{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:34px}
+.card{background:#fff;border-radius:18px;padding:26px;box-shadow:0 10px 26px rgba(62,47,42,.08)}
+.mock{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin:34px 0}
+.mock img{border-radius:14px}
+.bonos{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:30px}
+.bono .tag{display:inline-block;background:var(--verde);color:#fff;font-size:.75rem;font-weight:800;letter-spacing:.1em;padding:4px 12px;border-radius:999px;margin-bottom:10px}
+.oferta{max-width:560px;margin:0 auto;background:#fff;color:var(--cafe);border-radius:24px;padding:40px 32px;text-align:center;box-shadow:0 24px 50px rgba(0,0,0,.25)}
+.precio{font-family:"Playfair Display",serif;font-size:4rem;font-weight:800;color:var(--rosa-osc);line-height:1;margin:10px 0}
+.oferta ul{text-align:left}
+.garantia{display:flex;gap:16px;align-items:center;max-width:640px;margin:30px auto 0;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.2);border-radius:16px;padding:18px 22px;text-align:left}
+.garantia b{color:#fff}
+.sello{flex:0 0 64px;height:64px;border-radius:50%;border:2px solid #E9DCD2;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.8rem;text-align:center;line-height:1.1}
+details{background:#fff;border-radius:14px;padding:18px 22px;margin:12px auto;max-width:760px;box-shadow:0 6px 16px rgba(62,47,42,.06)}
+summary{cursor:pointer;font-weight:800;font-family:"Playfair Display",serif;font-size:1.1rem}
+details p{margin:10px 0 0;color:var(--gris)}
+.frase{font-family:"Playfair Display",serif;font-style:italic;font-size:clamp(1.5rem,3.5vw,2.2rem);max-width:760px;margin:0 auto 18px}
+footer{padding:36px 0;text-align:center;font-size:.85rem;color:var(--gris)}
+.sticky{display:none}
+@media(max-width:760px){
+ body{font-size:17px}
+ section{padding:52px 0}
+ .hero-grid,.tres,.bonos{grid-template-columns:1fr}
+ .hero-grid img{order:-1}
+ .polas{gap:10px}
+ .btn{display:block;width:100%;padding:17px 18px}
+ .sticky{display:block;position:fixed;left:0;right:0;bottom:0;padding:10px 14px;background:rgba(251,246,240,.96);box-shadow:0 -6px 18px rgba(0,0,0,.08);z-index:50}
+ footer{padding-bottom:96px}
+}
+</style>
+</head>
+<body>
+
+<section class="hero">
+ <div class="wrap hero-grid">
+  <div>
+   <span class="eyebrow">Un sistema amable y paso a paso</span>
+   <h1>Sal en la foto: cómo tomar fotos hermosas <em>con</em> tus hijos usando solo tu celular</h1>
+   <p class="lead" style="margin-left:0">De recién nacidos a adolescentes, en lugar de vivir siempre detrás de la cámara. Se acabó revisar tu galería y darte cuenta de que nunca apareces en ella.</p>
+   <a class="btn" href="#oferta">¡Esa soy yo, lo necesito!</a>
+  </div>
+  <img src="https://mama-guarda-este-momento.pages.dev/img/hero.webp" alt="Mamá abrazando a su hijo" width="560" height="700" fetchpriority="high">
+ </div>
+ <div class="wrap polas">
+  <figure class="pola" style="margin:0"><img src="https://mama-guarda-este-momento.pages.dev/img/foto1.webp" alt="" loading="lazy">Nuestros primeros días</figure>
+  <figure class="pola" style="margin:0"><img src="https://mama-guarda-este-momento.pages.dev/img/foto2.webp" alt="" loading="lazy">Creciendo con luz</figure>
+  <figure class="pola" style="margin:0"><img src="https://mama-guarda-este-momento.pages.dev/img/foto3.webp" alt="" loading="lazy">Vínculo inquebrantable</figure>
+ </div>
+</section>
+
+<section class="alt">
+ <div class="wrap">
+  <h2>Antes: los miedos que toda mamá tiene</h2>
+  <p class="lead center">Si te identificas con alguno de estos, esta guía es para ti.</p>
+  <ul class="check miedo">
+   <li>Tienes miles de fotos de tus hijos… y casi ninguna contigo.</li>
+   <li>Dependes de selfies que no logran capturar los momentos especiales.</li>
+   <li>Sigues posponiendo la “sesión de fotos” para algún día que nunca llega.</li>
+   <li>Evitas las fotos porque te sientes insegura con tu apariencia.</li>
+   <li>Sientes que la única opción es contratar a un fotógrafo profesional… o no tener fotos.</li>
+   <li>Temes que la infancia de tus hijos pase sin quedar registrada.</li>
+   <li>Te duele darte cuenta de que otra etapa ya se fue.</li>
+   <li>Crees que simplemente “no eres fotogénica”.</li>
+  </ul>
+  <div class="cta"><a class="btn" href="#oferta">Obtener acceso inmediato</a></div>
+ </div>
+</section>
+
+<section class="oscuro center">
+ <div class="wrap">
+  <h2>Si no sales en la foto…</h2>
+  <p class="lead">Un día tus hijos buscarán fotos de su infancia y encontrarán sus sonrisas, sus cumpleaños, sus primeros pasos… pero no a la persona que estuvo ahí en cada momento: tú.</p>
+  <p class="lead">Ellos no recuerdan si tenías el cabello perfecto o la casa ordenada. Recuerdan tus abrazos. Mereces estar en esos recuerdos.</p>
+  <a class="btn" href="#oferta">¡Sí! Estoy lista para salir en la foto</a>
+ </div>
+</section>
+
+<section>
+ <div class="wrap center">
+  <span class="eyebrow">Presentamos</span>
+  <h2>Mamá, Guarda Este Momento</h2>
+  <p class="lead">Un sistema sencillo y paso a paso para tomar fotos hermosas con tus hijos usando únicamente tu celular. Sin equipo profesional, sin fotógrafos costosos y sin conocimientos técnicos.</p>
+  <div class="tres" style="text-align:left">
+   <div class="card"><h3>📍 Dónde poner el celular</h3><p>Exactamente dónde colocar tu teléfono y cómo aparecer en la toma, cada vez.</p></div>
+   <div class="card"><h3>🤱 Poses por edad</h3><p>Poses naturales para cada etapa: recién nacidos, bebés, niños pequeños, niños grandes y adolescentes.</p></div>
+   <div class="card"><h3>📱 Ajustes de cámara</h3><p>Configuración paso a paso para iPhone, Samsung y Google Pixel.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="alt">
+ <div class="wrap">
+  <h2>Qué incluye la guía</h2>
+  <div class="mock">
+   <img src="https://mama-guarda-este-momento.pages.dev/img/indice.webp" alt="Índice de contenidos" loading="lazy">
+   <img src="https://mama-guarda-este-momento.pages.dev/img/biblioteca.webp" alt="Biblioteca de poses" loading="lazy">
+  </div>
+  <ul class="check">
+   <li>Sistema paso a paso para fotografiarte con tus hijos solo con el celular</li>
+   <li>Ubicación exacta del teléfono para salir en la toma</li>
+   <li>Biblioteca completa de poses, de recién nacidos a adolescentes</li>
+   <li>Ajustes para iPhone, Samsung y Google Pixel</li>
+   <li>Montajes en casa y al aire libre (¡incluso en espacios pequeños!)</li>
+   <li>Cómo usar la luz de tu hogar para transformar tus fotos</li>
+   <li>Qué ropa usar para fotos armoniosas</li>
+   <li>Técnicas rápidas para cuando los niños no cooperan</li>
+   <li>Pasos de edición simples y resultados listos para imprimir</li>
+   <li>Ideas para registrar cada temporada del año</li>
+   <li>Soluciones para quienes “no son fotogénicas”</li>
+   <li>Un proceso que puedes repetir una y otra vez</li>
+  </ul>
+  <div class="mock">
+   <img src="https://mama-guarda-este-momento.pages.dev/img/movil.webp" alt="La guía en el celular" loading="lazy">
+   <img src="https://mama-guarda-este-momento.pages.dev/img/tablet.webp" alt="La guía en la tablet" loading="lazy">
+  </div>
+  <div class="cta"><a class="btn" href="#oferta">Enséñame el sistema paso a paso</a></div>
+ </div>
+</section>
+
+<section>
+ <div class="wrap">
+  <h2>Después: lo que cambia</h2>
+  <ul class="check">
+   <li>Fotos hermosas en las que por fin apareces con tus hijos.</li>
+   <li>Recuerdos auténticos y llenos de alegría.</li>
+   <li>Te gustan (¡de verdad!) las fotos donde sales.</li>
+   <li>Ya no dependes de tu pareja ni de equipo costoso.</li>
+   <li>Te liberas del perfeccionismo: no necesitas el fondo ideal.</li>
+   <li>Creas recuerdos familiares que durarán para siempre.</li>
+  </ul>
+ </div>
+</section>
+
+<section class="alt">
+ <div class="wrap">
+  <h2>Además, 2 bonos incluidos</h2>
+  <div class="bonos">
+   <div class="card bono"><span class="tag">BONO 1 · GRATIS</span><h3>Miniguía: Las primeras 48 horas del bebé</h3><p>Ajustes del celular, cómo aprovechar la luz del hospital o de casa y fotos de detalles llenos de emoción.</p></div>
+   <div class="card bono"><span class="tag">BONO 2 · GRATIS</span><h3>Guía de autorretratos en el embarazo</h3><p>Poses del embarazo al recién nacido para documentar tu pancita tú misma, desde casa.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="oscuro" id="oferta">
+ <div class="wrap">
+  <div class="oferta">
+   <span class="eyebrow">Oferta especial</span>
+   <h3 style="font-size:1.6rem">Mamá, Guarda Este Momento + 2 bonos</h3>
+   <div class="precio">US$27</div>
+   <p style="color:var(--gris);margin-top:0">Pago único · Acceso inmediato · Producto digital</p>
+   <ul class="check">
+    <li>Guía completa Mamá, Guarda Este Momento</li>
+    <li>Bono: Las primeras 48 horas del bebé</li>
+    <li>Bono: Autorretratos en el embarazo</li>
+   </ul>
+   <div class="cta"><a class="btn checkout" href="https://pay.kiwify.com/A1XgRma">Sí, quiero la guía + 2 bonos</a></div>
+   <p style="font-size:.85rem;color:var(--gris);margin-bottom:0">Tarjeta de crédito o débito, PayPal, Apple Pay y Google Pay. Pago seguro por Kiwify.</p>
+  </div>
+  <div class="garantia">
+   <div class="sello">30<br>días</div>
+   <div><b>Garantía de 30 días.</b> Si la guía no es para ti, pides el reembolso dentro de 30 días desde la compra y te devolvemos el 100% de tu dinero.</div>
+  </div>
+ </div>
+</section>
+
+<section>
+ <div class="wrap">
+  <h2>“Pero… ¿de verdad funcionará para mí?”</h2>
+  <details open><summary>“No soy fotogénica.”</summary><p>Nadie nace “fotogénica”. La guía te enseña ángulos, luz y poses que te favorecen, para que te veas como realmente eres: una mamá presente y amorosa.</p></details>
+  <details><summary>“Odio casi todas las fotos donde salgo.”</summary><p>Casi siempre el problema es la posición del celular y la luz, no tú. Con unos pocos ajustes verás la diferencia desde la primera sesión.</p></details>
+  <details><summary>“Mis hijos nunca cooperan para las fotos.”</summary><p>Por eso el método se basa en momentos naturales y técnicas rápidas: juegos, abrazos y movimiento en vez de poses rígidas.</p></details>
+  <details><summary>“¿Necesito una cámara profesional?”</summary><p>No. Todo está pensado para tu celular (iPhone, Samsung o Google Pixel).</p></details>
+  <details><summary>“Mi casa es pequeña o desordenada.”</summary><p>Hay montajes específicos para espacios pequeños. No necesitas el fondo perfecto para crear recuerdos hermosos.</p></details>
+  <details><summary>“¿Cómo recibo la guía?”</summary><p>Inmediatamente después del pago recibirás un correo con el acceso a la guía y a los bonos.</p></details>
+  <details><summary>“¿Y si no me gusta?”</summary><p>Tienes 30 días de garantía. Si no es para ti, pides el reembolso y te devolvemos el 100%.</p></details>
+  <div class="cta"><a class="btn checkout" href="https://pay.kiwify.com/A1XgRma">¡Ok, estoy convencida!</a></div>
+ </div>
+</section>
+
+<section class="alt center">
+ <div class="wrap">
+  <p class="frase">Tus hijos no quieren una mamá perfecta en las fotos. Quieren a su mamá en las fotos.</p>
+  <p class="lead">Empieza hoy a crear los recuerdos que siempre soñaste, con el celular que ya tienes en tu bolsillo.</p>
+  <a class="btn checkout" href="https://pay.kiwify.com/A1XgRma">Sí, quiero salir en la foto · US$27</a>
+ </div>
+</section>
+
+<footer>
+ <div class="wrap">
+  <p>© 2026 Mamá, Guarda Este Momento. Todos los derechos reservados.</p>
+  <p>Este sitio no forma parte de Facebook Inc. ni está respaldado por Facebook de ninguna manera. Facebook es una marca registrada de Meta Platforms, Inc.</p>
+ </div>
+</footer>
+
+<div class="sticky"><a class="btn checkout" href="https://pay.kiwify.com/A1XgRma">Quiero la guía · US$27</a></div>
+
+<script>
+(function(){
+  // Repasa UTMs/fbclid de la página al checkout de Kiwify
+  var qs = new URLSearchParams(location.search);
+  var keep = ['utm_source','utm_medium','utm_campaign','utm_content','utm_term','fbclid','src','sck'];
+  document.querySelectorAll('a.checkout').forEach(function(a){
+    var u = new URL(a.href);
+    keep.forEach(function(k){ if(qs.get(k)) u.searchParams.set(k, qs.get(k)); });
+    a.href = u.toString();
+  });
+  if (typeof fbq === 'function') {
+    fbq('track','ViewContent',{content_name:'Mamá, Guarda Este Momento',content_type:'product',value:27,currency:'USD'});
+  }
+  document.addEventListener('click', function(e){
+    var a = e.target.closest && e.target.closest('a.checkout');
+    if (a && typeof fbq === 'function') {
+      // InitiateCheckout/Purchase vienen del píxel en Kiwify; aquí solo el clic
+      fbq('trackCustom','ClickCheckout',{content_name:'Mamá, Guarda Este Momento',value:27,currency:'USD'});
+    }
+  }, true);
+})();
+</script>
+</body>
+</html>
