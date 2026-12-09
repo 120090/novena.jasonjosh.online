@@ -90,8 +90,8 @@ footer a{color:var(--rosa-osc)}
 .barra .txt{flex:1;line-height:1.25;font-size:.9rem}
 .barra .txt b{font-size:1.05rem;color:var(--rosa-osc)}
 .barra .btn{margin:0;padding:12px 16px;font-size:.95rem;white-space:nowrap}
-@media(min-width:900px){.barra{display:none}}
-@media(max-width:899px){body{padding-bottom:72px}}
+body{padding-bottom:72px}
+@media(min-width:900px){.barra{justify-content:center}.barra .txt{flex:0 1 auto;margin-right:16px}}
 </style>
 </head>
 <body>
@@ -312,9 +312,9 @@ const CHECKOUT_URL = "https://pay.kiwify.com/A1XgRma";
 (function(){
   var tz=""; try{tz=Intl.DateTimeFormat().resolvedOptions().timeZone||"";}catch(e){}
   var m={"America/Mexico_City":"≈ $500 pesos mexicanos","America/Monterrey":"≈ $500 pesos mexicanos","America/Merida":"≈ $500 pesos mexicanos","America/Chihuahua":"≈ $500 pesos mexicanos","America/Hermosillo":"≈ $500 pesos mexicanos","America/Mazatlan":"≈ $500 pesos mexicanos","America/Tijuana":"≈ $500 pesos mexicanos","America/Cancun":"≈ $500 pesos mexicanos","America/Matamoros":"≈ $500 pesos mexicanos","America/Bogota":"≈ $88.000 pesos colombianos","America/Lima":"≈ S/ 93 soles","America/Santiago":"≈ $26.400 pesos chilenos","America/Punta_Arenas":"≈ $26.400 pesos chilenos"};
-  var t=m[tz]; if(!t) return;
+  var t=m[tz]||"≈ $500 MXN · $88.000 COP · S/ 93 · $26.400 CLP";
   var a=document.getElementById("moneda-local"); if(a) a.textContent=t;
-  var b=document.getElementById("barra-local"); if(b) b.textContent=t;
+  var b=document.getElementById("barra-local"); if(b&&m[tz]) b.textContent=m[tz];
 })();
 /* Barra fija de compra en el celular, aparece después del inicio */
 (function(){
