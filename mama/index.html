@@ -84,6 +84,14 @@ footer a{color:var(--rosa-osc)}
 .aparatos .tablet{width:22%}
 .aparatos .movil{width:13%}
 .aparatos .laptop{width:46%}
+.local{font-weight:700;color:var(--cafe);margin:2px 0 6px;font-size:1.05rem}
+.barra{position:fixed;left:0;right:0;bottom:0;z-index:50;background:#fff;box-shadow:0 -4px 18px rgba(62,47,42,.15);padding:10px 14px;display:flex;align-items:center;gap:12px;transform:translateY(110%);transition:transform .3s}
+.barra.on{transform:none}
+.barra .txt{flex:1;line-height:1.25;font-size:.9rem}
+.barra .txt b{font-size:1.05rem;color:var(--rosa-osc)}
+.barra .btn{margin:0;padding:12px 16px;font-size:.95rem;white-space:nowrap}
+@media(min-width:900px){.barra{display:none}}
+@media(max-width:899px){body{padding-bottom:72px}}
 </style>
 </head>
 <body>
@@ -230,7 +238,8 @@ footer a{color:var(--rosa-osc)}
    <h2>Mamá, Guarda Este Momento + 2 bonos</h2>
    <p class="comparar">Una sesión con fotógrafo profesional: <s>hasta $479</s></p>
    <p class="comparar"><strong>Hacerlo tú en casa, con tu celular:</strong></p>
-   <p class="precio">$27</p>
+   <p class="precio">$27 <span style="font-size:1.4rem">USD</span></p>
+   <p class="local" id="moneda-local"></p>
    <p style="color:var(--gris)">Pago único · Acceso inmediato · Producto digital</p>
    <ul class="lista si" style="text-align:left;margin:20px 0 28px">
     <li>Guía completa <strong>Mamá, Guarda Este Momento</strong></li>
@@ -284,6 +293,7 @@ footer a{color:var(--rosa-osc)}
  </div>
 </footer>
 
+<div class="barra" id="barra"><div class="txt"><b>$27 USD</b> · pago único<br><span id="barra-local">Garantía de 30 días</span></div><a href="#" class="btn pagar">Quiero la guía</a></div>
 <script>
 /* Enlace de pago: todos los botones lo usan automáticamente.
    Pasa los UTM / fbclid del anuncio al checkout. */
@@ -295,6 +305,23 @@ const CHECKOUT_URL = "https://pay.kiwify.com/A1XgRma";
     a.href = url;
     a.addEventListener('click', function(){ if (window.fbq) fbq('trackCustom','ClickCheckout'); });
   });
+})();
+
+/* Precio aproximado en la moneda local, según la zona horaria del visitante
+   (tipos de cambio aproximados de nov/2026). */
+(function(){
+  var tz=""; try{tz=Intl.DateTimeFormat().resolvedOptions().timeZone||"";}catch(e){}
+  var m={"America/Mexico_City":"≈ $500 pesos mexicanos","America/Monterrey":"≈ $500 pesos mexicanos","America/Merida":"≈ $500 pesos mexicanos","America/Chihuahua":"≈ $500 pesos mexicanos","America/Hermosillo":"≈ $500 pesos mexicanos","America/Mazatlan":"≈ $500 pesos mexicanos","America/Tijuana":"≈ $500 pesos mexicanos","America/Cancun":"≈ $500 pesos mexicanos","America/Matamoros":"≈ $500 pesos mexicanos","America/Bogota":"≈ $88.000 pesos colombianos","America/Lima":"≈ S/ 93 soles","America/Santiago":"≈ $26.400 pesos chilenos","America/Punta_Arenas":"≈ $26.400 pesos chilenos"};
+  var t=m[tz]; if(!t) return;
+  var a=document.getElementById("moneda-local"); if(a) a.textContent=t;
+  var b=document.getElementById("barra-local"); if(b) b.textContent=t;
+})();
+/* Barra fija de compra en el celular, aparece después del inicio */
+(function(){
+  var bar=document.getElementById("barra"), hero=document.querySelector(".hero"), of=document.getElementById("oferta");
+  function chk(){var y=window.scrollY, h=hero?hero.offsetHeight:600, o=of?of.getBoundingClientRect():null;
+    var enOferta=o&&o.top<window.innerHeight&&o.bottom>0; bar.classList.toggle("on",y>h*0.8&&!enOferta);}
+  window.addEventListener("scroll",chk,{passive:true}); chk();
 })();
 </script>
 </body>
