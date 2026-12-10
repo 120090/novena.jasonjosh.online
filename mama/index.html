@@ -99,6 +99,7 @@ body{padding-bottom:72px}
 .galeria figcaption b{display:block;font-family:"Playfair Display",serif;font-size:1.1rem;color:var(--rosa-osc);margin-bottom:2px}
 .nota-ilus{font-size:.8rem;color:var(--gris);text-align:center;margin-top:14px}
 @media(max-width:760px){.galeria{grid-template-columns:1fr;max-width:420px;margin-left:auto;margin-right:auto}}
+.local-mini{font-size:.9rem;color:var(--gris);margin:8px 0 0}
 </style>
 </head>
 <body>
@@ -110,6 +111,7 @@ body{padding-bottom:72px}
    <h1>Sal en la foto: cómo tomar fotos hermosas <em>CON</em> tus hijos usando solo tu celular</h1>
    <p class="lead" style="margin-left:0">De recién nacidos a adolescentes — en lugar de vivir siempre detrás de la cámara. Se acabó revisar tu galería y darte cuenta de que nunca apareces en ella.</p>
    <a href="#oferta" class="btn pagar">¡Esa soy yo, lo necesito!</a>
+   <p class="local-mini moneda"></p>
   </div>
   <img src="https://mama-guarda-este-momento.pages.dev/img/hero.webp" alt="Mamá abrazando a su hijo">
  </div>
@@ -243,10 +245,10 @@ body{padding-bottom:72px}
 
 <section class="alt">
  <div class="wrap">
-  <h2>Bonos de regalo <em>(valor de $54)</em></h2>
+  <h2>Bonos de regalo: <s style="color:var(--gris)">$54</s> <em>hoy gratis</em></h2>
   <div class="grid2">
-   <div class="card bonus"><span class="tag">Bono 1 · Gratis</span><h3>Miniguía: Las primeras 48 horas del bebé</h3><p>Ajustes del celular, cómo aprovechar la luz del hospital o de casa y fotos de detalles llenos de emoción.</p></div>
-   <div class="card bonus"><span class="tag">Bono 2 · Gratis</span><h3>Guía de autorretratos en el embarazo</h3><p>Poses del embarazo al recién nacido para documentar tu pancita tú misma, desde casa.</p></div>
+   <div class="card bonus"><span class="tag">Bono 1 · <s>$27</s> Gratis</span><h3>Miniguía: Las primeras 48 horas del bebé</h3><p>Ajustes del celular, cómo aprovechar la luz del hospital o de casa y fotos de detalles llenos de emoción.</p></div>
+   <div class="card bonus"><span class="tag">Bono 2 · <s>$27</s> Gratis</span><h3>Guía de autorretratos en el embarazo</h3><p>Poses del embarazo al recién nacido para documentar tu pancita tú misma, desde casa.</p></div>
   </div>
  </div>
 </section>
@@ -259,12 +261,12 @@ body{padding-bottom:72px}
    <p class="comparar">Una sesión con fotógrafo profesional: <s>hasta $479</s></p>
    <p class="comparar"><strong>Hacerlo tú en casa, con tu celular:</strong></p>
    <p class="precio">$27 <span style="font-size:1.4rem">USD</span></p>
-   <p class="local" id="moneda-local"></p>
+   <p class="local moneda" id="moneda-local"></p>
    <p style="color:var(--gris)">Pago único · Acceso inmediato · Producto digital</p>
    <ul class="lista si" style="text-align:left;margin:20px 0 28px">
     <li>Guía completa <strong>Mamá, Guarda Este Momento</strong></li>
-    <li>Bono: Las primeras 48 horas del bebé</li>
-    <li>Bono: Autorretratos en el embarazo</li>
+    <li>Bono: Las primeras 48 horas del bebé <s style="color:var(--gris)">$27</s> <strong>gratis</strong></li>
+    <li>Bono: Autorretratos en el embarazo <s style="color:var(--gris)">$27</s> <strong>gratis</strong></li>
    </ul>
    <a href="#" class="btn pagar">Sí, quiero la guía + 2 bonos<small>Acceso inmediato por $27</small></a>
    <p class="garantia">🛡️ <strong>Garantía de 30 días:</strong> si no es para ti, te devolvemos el 100% de tu dinero. Sin preguntas.</p>
@@ -301,7 +303,8 @@ body{padding-bottom:72px}
  <div class="wrap center">
   <h2>Tus hijos no quieren una mamá perfecta en las fotos. Quieren a su mamá en las fotos.</h2>
   <p class="lead">Empieza hoy a crear los recuerdos que siempre soñaste, con el celular que ya tienes en tu bolsillo.</p>
-  <a href="#oferta" class="btn pagar">Sí, quiero salir en la foto · $27</a>
+  <a href="#oferta" class="btn pagar">Sí, quiero salir en la foto · $27 USD</a>
+  <p class="local-mini moneda" style="color:#fff;opacity:.85"></p>
  </div>
 </section>
 
@@ -333,8 +336,8 @@ const CHECKOUT_URL = "https://pay.kiwify.com/A1XgRma";
   var tz=""; try{tz=Intl.DateTimeFormat().resolvedOptions().timeZone||"";}catch(e){}
   var m={"America/Mexico_City":"≈ $500 pesos mexicanos","America/Monterrey":"≈ $500 pesos mexicanos","America/Merida":"≈ $500 pesos mexicanos","America/Chihuahua":"≈ $500 pesos mexicanos","America/Hermosillo":"≈ $500 pesos mexicanos","America/Mazatlan":"≈ $500 pesos mexicanos","America/Tijuana":"≈ $500 pesos mexicanos","America/Cancun":"≈ $500 pesos mexicanos","America/Matamoros":"≈ $500 pesos mexicanos","America/Bogota":"≈ $88.000 pesos colombianos","America/Lima":"≈ S/ 93 soles","America/Santiago":"≈ $26.400 pesos chilenos","America/Punta_Arenas":"≈ $26.400 pesos chilenos"};
   var t=m[tz]||"≈ $500 MXN · $88.000 COP · S/ 93 · $26.400 CLP";
-  var a=document.getElementById("moneda-local"); if(a) a.textContent=t;
-  var b=document.getElementById("barra-local"); if(b&&m[tz]) b.textContent=m[tz];
+  document.querySelectorAll(".moneda").forEach(function(e){e.textContent=(e.id?"":"$27 USD ")+t;});
+  var b=document.getElementById("barra-local"); if(b) b.textContent=m[tz]||"≈ $500 MXN · S/ 93 · $88.000 COP";
 })();
 /* Barra fija de compra en el celular, aparece después del inicio */
 (function(){
