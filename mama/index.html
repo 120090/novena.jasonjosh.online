@@ -69,7 +69,7 @@ footer a{color:var(--rosa-osc)}
 .pola{background:#fff;padding:14px 14px 0;box-shadow:0 10px 26px rgba(62,47,42,.16);width:250px;transform:rotate(var(--r,0deg));transition:.25s}
 .pola:hover{transform:rotate(0) translateY(-6px)}
 .pola:nth-child(1){--r:-4deg}.pola:nth-child(2){--r:3deg}.pola:nth-child(3){--r:-2deg}
-.pola img{width:100%;aspect-ratio:1;object-fit:cover;background:var(--arena)}
+.pola img{width:100%;aspect-ratio:4/5;object-fit:cover;background:var(--arena)}
 .pola figcaption{font-family:"Playfair Display",serif;font-style:italic;font-size:1rem;text-align:center;padding:14px 4px 18px;line-height:1.3}
 @media(max-width:560px){.pola{width:82%}}
 
@@ -92,6 +92,13 @@ footer a{color:var(--rosa-osc)}
 .barra .btn{margin:0;padding:12px 16px;font-size:.95rem;white-space:nowrap}
 body{padding-bottom:72px}
 @media(min-width:900px){.barra{justify-content:center}.barra .txt{flex:0 1 auto;margin-right:16px}}
+.galeria{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:28px}
+.galeria figure{margin:0;background:#fff;border-radius:18px;overflow:hidden;box-shadow:0 10px 26px rgba(62,47,42,.12)}
+.galeria img{width:100%;aspect-ratio:9/14;object-fit:cover;display:block}
+.galeria figcaption{padding:14px 16px 18px;font-size:.95rem;line-height:1.45}
+.galeria figcaption b{display:block;font-family:"Playfair Display",serif;font-size:1.1rem;color:var(--rosa-osc);margin-bottom:2px}
+.nota-ilus{font-size:.8rem;color:var(--gris);text-align:center;margin-top:14px}
+@media(max-width:760px){.galeria{grid-template-columns:1fr;max-width:420px;margin-left:auto;margin-right:auto}}
 </style>
 </head>
 <body>
@@ -110,10 +117,11 @@ body{padding-bottom:72px}
 
 <section style="padding:20px 0 64px">
  <div class="wrap polas">
-  <figure class="pola"><img src="https://mama-guarda-este-momento.pages.dev/img/foto1.webp" alt=""><figcaption>Nuestros primeros días</figcaption></figure>
-  <figure class="pola"><img src="https://mama-guarda-este-momento.pages.dev/img/foto2.webp" alt=""><figcaption>Creciendo con luz</figcaption></figure>
-  <figure class="pola"><img src="https://mama-guarda-este-momento.pages.dev/img/foto3.webp" alt=""><figcaption>Vínculo inquebrantable</figcaption></figure>
+  <figure class="pola"><img src="img/p1.webp" alt="Mamá e hijo jugando en el sofá junto a la ventana" style="object-position:35% 60%"><figcaption>Luz de ventana, un sábado cualquiera</figcaption></figure>
+  <figure class="pola"><img src="img/p2.webp" alt="Mamá e hija riendo junto al árbol de Navidad" style="object-position:50% 70%"><figcaption>Navidad, con el temporizador</figcaption></figure>
+  <figure class="pola"><img src="img/p3.webp" alt="Familia acostada en la alfombra junto al árbol" style="object-position:50% 45%"><figcaption>Desde arriba, todos juntos</figcaption></figure>
  </div>
+ <p class="nota-ilus">Imágenes ilustrativas.</p>
 </section>
 
 <section class="alt">
@@ -202,6 +210,20 @@ body{padding-bottom:72px}
    <div class="card"><h3>💛 Momentos reales</h3><p>Capturar lo espontáneo aunque los niños no se queden quietos: menos pose, más recuerdo.</p></div>
   </div>
   <p class="center" style="margin-top:32px"><a href="#oferta" class="btn pagar">Quiero tomar fotos así</a></p>
+ </div>
+</section>
+
+<section>
+ <div class="wrap">
+  <h2>Así pueden verse <em>tus</em> fotos</h2>
+  <p class="lead center">Sin fotógrafo, sin cámara cara: solo tu celular, la luz de tu casa y lo que aprendes en la guía.</p>
+  <div class="galeria">
+   <figure><img src="img/g1.webp" alt="Familia decorando el árbol de Navidad" loading="lazy" style="object-position:55% 55%"><figcaption><b>Desde la puerta</b>Celular apoyado y temporizador: toda la familia en la foto, decorando el árbol.</figcaption></figure>
+   <figure><img src="img/g2.webp" alt="Familia riendo en el sofá, en blanco y negro" loading="lazy" style="object-position:50% 80%"><figcaption><b>Blanco y negro + ventana</b>Risas de verdad, sin posar. La luz de la ventana hace todo el trabajo.</figcaption></figure>
+   <figure><img src="img/g3.webp" alt="Pareja bailando en la cocina mientras el hijo mira" loading="lazy" style="object-position:55% 60%"><figcaption><b>Modo ráfaga</b>Un baile en la cocina y el instante exacto del giro, guardado para siempre.</figcaption></figure>
+  </div>
+  <p class="nota-ilus">Imágenes ilustrativas de los tipos de foto que enseña la guía.</p>
+  <p class="center" style="margin-top:28px"><a href="#oferta" class="btn pagar">Quiero aprender a tomar fotos así</a></p>
  </div>
 </section>
 
