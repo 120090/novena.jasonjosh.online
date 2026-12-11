@@ -345,7 +345,7 @@ const CHECKOUT_URL = "https://pay.kiwify.com/A1XgRma";
    (tipos de cambio aproximados de nov/2026). */
 (function(){
   var tz=""; try{tz=Intl.DateTimeFormat().resolvedOptions().timeZone||"";}catch(e){}
-  var m={"America/Mexico_City":"≈ $500 pesos mexicanos","America/Monterrey":"≈ $500 pesos mexicanos","America/Merida":"≈ $500 pesos mexicanos","America/Chihuahua":"≈ $500 pesos mexicanos","America/Hermosillo":"≈ $500 pesos mexicanos","America/Mazatlan":"≈ $500 pesos mexicanos","America/Tijuana":"≈ $500 pesos mexicanos","America/Cancun":"≈ $500 pesos mexicanos","America/Matamoros":"≈ $500 pesos mexicanos","America/Bogota":"≈ $88.000 pesos colombianos","America/Lima":"≈ S/ 93 soles","America/Santiago":"≈ $26.400 pesos chilenos","America/Punta_Arenas":"≈ $26.400 pesos chilenos"};
+  var m={"America/Mexico_City":"≈ $500 pesos mexicanos","America/Monterrey":"≈ $500 pesos mexicanos","America/Merida":"≈ $500 pesos mexicanos","America/Chihuahua":"≈ $500 pesos mexicanos","America/Hermosillo":"≈ $500 pesos mexicanos","America/Mazatlan":"≈ $500 pesos mexicanos","America/Tijuana":"≈ $500 pesos mexicanos","America/Cancun":"≈ $500 pesos mexicanos","America/Matamoros":"≈ $500 pesos mexicanos","America/Bogota":"≈ $88.000 pesos colombianos","America/Lima":"≈ S/ 93 soles","America/Santiago":"≈ $26.400 pesos chilenos","America/Punta_Arenas":"≈ $26.400 pesos chilenos","Europe/Madrid":"≈ 23 € (euros)","Atlantic/Canary":"≈ 23 € (euros)","Africa/Ceuta":"≈ 23 € (euros)"};
   var t=m[tz]||"≈ $500 MXN · $88.000 COP · S/ 93 · $26.400 CLP";
   document.querySelectorAll(".moneda").forEach(function(e){e.textContent=(e.id?"":"$27 USD ")+t;});
   var b=document.getElementById("barra-local"); if(b) b.textContent=m[tz]||"≈ $500 MXN · S/ 93 · $88.000 COP";
