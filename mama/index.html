@@ -110,6 +110,12 @@ body{padding-bottom:72px}
 @media(max-width:520px){.notif{left:10px;right:10px;max-width:none}}
 .topo{background:var(--cafe);color:#fff;text-align:center;font-size:.9rem;padding:9px 12px;font-weight:700;letter-spacing:.2px}
 .topo b{color:#F3D9B1}
+.bono-wrap{display:grid;grid-template-columns:minmax(0,380px) 1fr;gap:28px;align-items:center;margin-top:24px}
+.bono-foto{margin:0;background:#fff;padding:10px 10px 14px;border-radius:16px;box-shadow:0 12px 30px rgba(62,47,42,.14)}
+.bono-foto img{width:100%;max-height:620px;object-fit:cover;border-radius:10px;display:block}
+.bono-foto figcaption{text-align:center;font-family:"Playfair Display",serif;font-style:italic;color:var(--rosa-osc);margin-top:10px}
+.bono-cards{display:grid;gap:18px}
+@media(max-width:760px){.bono-wrap{grid-template-columns:1fr}.bono-foto{max-width:360px;margin:0 auto}.bono-foto img{max-height:520px}}
 </style>
 </head>
 <body>
@@ -257,9 +263,13 @@ body{padding-bottom:72px}
 <section class="alt">
  <div class="wrap">
   <h2>Bonos de regalo: <s style="color:var(--gris)">$54</s> <em>hoy gratis</em></h2>
-  <div class="grid2">
+  <p class="lead center">El bono de las primeras 48 horas te enseña a guardar momentos así, desde el hospital hasta los primeros días en casa:</p>
+  <div class="bono-wrap">
+   <figure class="bono-foto"><img src="img/recien.webp" alt="Momentos de familias con su recién nacido en el hospital y en casa" loading="lazy"><figcaption>Los primeros días pasan una sola vez</figcaption></figure>
+   <div class="bono-cards">
    <div class="card bonus"><span class="tag">Bono 1 · <s>$27</s> Gratis</span><h3>Miniguía: Las primeras 48 horas del bebé</h3><p>Ajustes del celular, cómo aprovechar la luz del hospital o de casa y fotos de detalles llenos de emoción.</p></div>
    <div class="card bonus"><span class="tag">Bono 2 · <s>$27</s> Gratis</span><h3>Guía de autorretratos en el embarazo</h3><p>Poses del embarazo al recién nacido para documentar tu pancita tú misma, desde casa.</p></div>
+  </div>
   </div>
  </div>
 </section>
