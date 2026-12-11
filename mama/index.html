@@ -108,9 +108,12 @@ body{padding-bottom:72px}
 .notif .tx small{display:block;color:var(--gris);font-size:.75rem;margin-top:2px}
 .notif .x{position:absolute;top:4px;right:8px;font-size:.9rem;color:var(--gris)}
 @media(max-width:520px){.notif{left:10px;right:10px;max-width:none}}
+.topo{background:var(--cafe);color:#fff;text-align:center;font-size:.9rem;padding:9px 12px;font-weight:700;letter-spacing:.2px}
+.topo b{color:#F3D9B1}
 </style>
 </head>
 <body>
+<div class="topo" id="topo">🎄 Aprende hoy y toma <b>tus fotos de Navidad</b> este año · Acceso inmediato</div>
 
 <section class="hero">
  <div class="wrap hero-grid">
@@ -357,6 +360,8 @@ const CHECKOUT_URL = "https://pay.kiwify.com/A1XgRma";
 </script>
 <div class="notif" id="notif"><span class="ic" id="nic"></span><span class="tx" id="ntx"></span><span class="x" id="nx">×</span></div>
 <script>
+(function(){var d=Math.ceil((new Date(new Date().getFullYear(),11,25)-new Date())/864e5),t=document.getElementById("topo");
+ if(t&&d>1&&d<=24) t.innerHTML="🎄 <b>Faltan "+d+" días para Navidad</b> · Aprende hoy y sal en las fotos este año";})();
 /* Notificaciones. VENTAS = solo compras reales (copiar de Kiwify: primer nombre, país, fecha/hora UTC). */
 (function(){
   var VENTAS=[{n:"Dominic",p:"México",t:"2026-12-10T15:48:00Z"}];
