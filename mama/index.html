@@ -341,7 +341,7 @@ body{padding-bottom:72px}
 <script>
 /* Enlace de pago: todos los botones lo usan automáticamente.
    Pasa los UTM / fbclid del anuncio al checkout. */
-const CHECKOUT_URL = "https://pay.hotmart.com/K108924023F";
+const CHECKOUT_URL = "https://pay.hotmart.com/K108924023F?checkoutMode=10";
 (function(){
   var url = CHECKOUT_URL, q = location.search;
   if (q && q.length > 1) url += (url.indexOf('?') > -1 ? '&' : '?') + q.slice(1);
