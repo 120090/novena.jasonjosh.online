@@ -341,7 +341,7 @@ body{padding-bottom:72px}
 <script>
 /* Enlace de pago: todos los botones lo usan automáticamente.
    Pasa los UTM / fbclid del anuncio al checkout. */
-const CHECKOUT_URL = "https://pay.kiwify.com/A1XgRma";
+const CHECKOUT_URL = "https://pay.hotmart.com/K108924023F";
 (function(){
   var url = CHECKOUT_URL, q = location.search;
   if (q && q.length > 1) url += (url.indexOf('?') > -1 ? '&' : '?') + q.slice(1);
@@ -372,7 +372,7 @@ const CHECKOUT_URL = "https://pay.kiwify.com/A1XgRma";
 <script>
 (function(){var d=Math.ceil((new Date(new Date().getFullYear(),11,25)-new Date())/864e5),t=document.getElementById("topo");
  if(t&&d>1&&d<=24) t.innerHTML="🎄 <b>Faltan "+d+" días para Navidad</b> · Aprende hoy y sal en las fotos este año";})();
-/* Notificaciones. VENTAS = solo compras reales (copiar de Kiwify: primer nombre, país, fecha/hora UTC). */
+/* Notificaciones. VENTAS = solo compras reales (copiar de Hotmart: primer nombre, país, fecha/hora UTC). */
 (function(){
   var VENTAS=[{n:"Dominic",p:"México",t:"2026-12-10T15:48:00Z"}];
   function hace(t){var h=Math.round((Date.now()-new Date(t))/36e5);if(h<1)return "hace unos minutos";if(h<24)return "hace "+h+(h==1?" hora":" horas");var d=Math.round(h/24);return d==1?"ayer":"hace "+d+" días";}
